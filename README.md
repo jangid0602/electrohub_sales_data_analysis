@@ -5,7 +5,7 @@
 
 ## Problem Statement
 
-This dashboard helps **ElectroHub** evaluate sales performance, promotional discounting, and profitability across products, categories, cities, and time periods[cite: 10]. By tracking revenue trends, top and bottom performing products, period-over-period comparisons, and order-level details, stakeholders can identify high-performing products and categories, assess the impact of discounts and promotions, and support data-driven commercial decisions.
+This dashboard helps **ElectroHub** evaluate sales performance, promotional discounting, and profitability across products, categories, cities, and time periods. By tracking revenue trends, top and bottom performing products, period-over-period comparisons, and order-level details, stakeholders can identify high-performing products and categories, assess the impact of discounts and promotions, and support data-driven commercial decisions.
 
 ### Business Requirements Covered
 
