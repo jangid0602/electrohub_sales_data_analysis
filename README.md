@@ -1,8 +1,6 @@
 
 # ElectroHub — Sales, Profit & Promotion Analytics Dashboard
 
-### Dashboard Link : `[Insert Power BI Service Link]`
-
 ## Problem Statement
 
 This dashboard helps **ElectroHub** evaluate sales performance, promotional discounting, and profitability across products, categories, cities, and time periods. By tracking revenue trends, top and bottom performing products, period-over-period comparisons, and order-level details, stakeholders can identify high-performing products and categories, assess the impact of discounts and promotions, and support data-driven commercial decisions.
@@ -35,4 +33,4 @@ This dashboard helps **ElectroHub** evaluate sales performance, promotional disc
 
 # Report Snapshot (Power BI Desktop)
 
-`![Report Desktop Snapshot]([Insert Power BI Desktop Screenshot Link])`
+`![Report Desktop Snapshot](Png1.png)`
