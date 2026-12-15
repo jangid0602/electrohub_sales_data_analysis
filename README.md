@@ -33,4 +33,10 @@ This dashboard helps **ElectroHub** evaluate sales performance, promotional disc
 
 # Report Snapshot (Power BI Desktop)
 
-`![Report Desktop Snapshot](<Png 1.png>)`
+![Report Snapshot 1](Png%201.png)
+
+![Report Snapshot 2](Png%202.png)
+
+![Report Snapshot 3](Png%203.png)
+
+![Report Snapshot 4](Png%204.png)
